@@ -1,9 +1,9 @@
 dependencies:
 - name: kube-prometheus-stack
   repository: https://prometheus-community.github.io/helm-charts
-  version: 88.6.0
+  version: 97.3.1
 - name: rustfs
   repository: https://charts.rustfs.com/
   version: 0.12.0
-digest: sha256:5b96613739dcb771c60df9c390674b186eb320c0f29651f803a9dd65324d7c83
-generated: "2026-08-28T10:11:29.841286188Z"
+digest: sha256:b52a4b711258ca1f2ba0eae0807d89bc969f4f3a2cee9604645722ba2a4ac4a8
+generated: "2026-12-31T23:23:41.937409148Z"
